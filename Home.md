@@ -1,3 +1,3 @@
 ## Конспекты
-* Дополнительные возможности работы с GreenDAO
+* [Дополнительные возможности GreenDAO или  GreenDAO Helper](https://github.com/DmiSb/DevIntensive/wiki/GreenDAO-Helper)
 
