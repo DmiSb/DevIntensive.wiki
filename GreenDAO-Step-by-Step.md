@@ -163,3 +163,19 @@ P.S. Сборку проекта необходимо проводить пос�
 
 ## Работа с объектами БД
 
+В классе приложения можно завести статическое поле 
+```
+private static DaoSession sDaoSession;
+```
+и в методе _onCreate()_ провести инициализацию и получить сессию подключения к базе данных
+```
+DaoMaster.DevOpenHelper helper = new DaoMaster.DevOpenHelper(this, "devintensive-db");
+Database db = helper.getWritableDb();
+sDaoSession = new DaoMaster(db).newSession();
+```
+Для доступа к экземпляру сессии можно создать статический метод
+```
+public static DaoSession getDaoSession() {
+    return sDaoSession;
+}
+```
