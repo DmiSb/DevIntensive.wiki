@@ -151,5 +151,6 @@ _@Unique_ - значение поля должно быть уникальным
 
 _@Index(unique = true)_ - по полю должен быть создан индекс
 
- _@ToMany(joinProperties = {_
-            _@JoinProperty(name = "remoteId", referencedName = "userRemoteId")_ - определяется связь таблицы по типу один - ко многим, где в данном случае: _name = "remoteId"_ - имя колонки для связи текущей таблицы, а _referencedName = "userRemoteId"_ - имя колонки связываемой таблицы
+ _@ToMany_ - определяет связь таблицы по типу один - ко многим c описанием связи, где в данном случае: 
+* name = "remoteId" - имя колонки для связи текущей таблицы, 
+* referencedName = "userRemoteId" - имя колонки связываемой таблицы
